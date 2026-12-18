@@ -1,0 +1,10 @@
+{
+  "name": "Klaro — Xreal Air Pro Polish-English Interpreter",
+  "description": "Real-time Polish-to-English AR glasses subtitles for Xreal Air Pro, automatic Polish voice readout for spoken English, and contextual Polish reply suggestions.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
